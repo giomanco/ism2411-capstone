@@ -1,6 +1,6 @@
 # ISM2411 Capstone — Employee Retention Analysis
 
-[![Capstone video]()
+[![Capstone video](https://img.youtube.com/vi/huzLYQDL52E/0.jpg)](https://www.youtube.com/watch?v=huzLYQDL52E)
 
 ## How to Run
 1. Install required Python libraries:
